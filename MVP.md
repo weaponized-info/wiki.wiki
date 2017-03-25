@@ -63,3 +63,12 @@ An `Action` is either an
 	- Go to this one that is being run without them
 	- Call them to tell them they are a coward
 
+## Mockups
+
+### Front page
+
+![](https://github.com/weaponized-info/mvp/blob/master/mockups/Front%20Page.png?raw=true)
+
+### Results
+
+![](https://github.com/weaponized-info/mvp/blob/master/mockups/Results.png?raw=true)
